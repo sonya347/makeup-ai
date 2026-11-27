@@ -53,7 +53,7 @@ if st.button("🪄 Подобрать макияж", type="primary", use_contain
 Отвечай структурировано, с эмодзи и заголовками. На русском языке."""
 
             response = client.chat.completions.create(
-                model="meta-llama/Llama-3.2-90B-Vision-Instruct",
+                model="meta-llama/Llama-3.2-11B-Vision-Instruct",
                 messages=[{
                     "role": "user",
                     "content": [
